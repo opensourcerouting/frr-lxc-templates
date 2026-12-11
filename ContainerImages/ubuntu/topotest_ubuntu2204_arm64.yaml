@@ -470,6 +470,8 @@ actions:
       pip3 install setproctitle py pytest-xdist zmq
       pip3 install ipaddr ipaddress pingparsing "pytest-html>=3.1.1"
       pip3 install grpcio-tools munet protobuf
+      pip3 install psutil
+      deactivate
 
       # Create ExaBGP 4 Environment
       . /root/pytest_exabgp4/bin/activate
@@ -499,6 +501,7 @@ actions:
       # Install ExaBGP 4
       #pip install git+https://github.com/opensourcerouting/exabgp@4.2.11-frr
       pip install git+https://github.com/Exa-Networks/exabgp@0659057837cd6c6351579e9f0fa47e9fb7de7311
+      pip install psutil
       deactivate
 
       # Create exabgp user
